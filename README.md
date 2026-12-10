@@ -9,9 +9,18 @@
 
 | 项目 | 一句话说明 | 技术特点 |
 | :--- | :--- | :--- |
+| **[memory-hygiene](https://github.com/Elaistra/memory-hygiene)** ([在线体验](https://elaistra.github.io/memory-hygiene/)) | AI 记忆库与规则体检仪（面向 `CLAUDE.md` / `AGENTS.md` / Obsidian AI 笔记） | 零依赖 Python CLI + **100% 本地浏览器拖放网页版（零上传、中英双语）** · 拦住状态污染、补丁空纸条、超期未核对与死链 |
 | **[video-qc](https://github.com/Elaistra/video-qc)** | 本地视频自动化质检与抽帧接触表工具（面向短视频、CG/MMD 成片、AIGC 批量验收） | Python + FFmpeg/FFprobe · 逐帧检测黑屏/闪烁/冻帧/跳帧、CFR/VFR、LUFS/真峰值/削波与音画时长差 |
 | **[mmd-preflight](https://github.com/Elaistra/mmd-preflight)** | 原生 MMD + Ray-MMD 渲前静态安检器 | 零第三方依赖 Python 3.12+ · 离线解析 PMM/EMM/PMX/VMD/Ray 宏，一键拦截缺图、漏绑、抗锯齿误配与开头静音 |
 | **[delta-harmonica](https://github.com/Elaistra/delta-harmonica)** | 自动化口琴演奏工具与社区 MIDI 资源支持 | 桌面自动化辅助工具 |
+
+### 效果预览（`memory-hygiene` 零服务器本地网页版）
+
+<p align="center">
+  <a href="https://elaistra.github.io/memory-hygiene/">
+    <img src="https://raw.githubusercontent.com/Elaistra/memory-hygiene/main/docs/preview.png" alt="memory-hygiene offline web app" width="760" />
+  </a>
+</p>
 
 ### 效果预览（`video-qc` 自动生成抽帧接触表）
 
