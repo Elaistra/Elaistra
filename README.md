@@ -9,14 +9,14 @@
 
 [个人工具箱](https://elaistra.github.io/) · [粘贴截图压缩或转格式](https://elaistra.github.io/#tool-compress) · [随手记草稿](https://elaistra.github.io/#tool-draft) · [共享屏幕或加入观看](https://elaistra.github.io/share/) · [网站源码](https://github.com/Elaistra/Elaistra.github.io)
 
-| 想做什么 | 项目 | 直接上手 |
-| :--- | :--- | :--- |
-| 查 `AGENTS.md`、`CLAUDE.md` 和笔记里的过期记录、死链 | [memory-hygiene](https://github.com/Elaistra/memory-hygiene) | [打开网页版](https://elaistra.github.io/memory-hygiene/)，文件在本机检查 |
-| 批量查成片的黑屏、闪帧和静音，按时间码回看 | [video-qc](https://github.com/Elaistra/video-qc) | [拖入多个视频或生成汇总](https://github.com/Elaistra/video-qc/blob/main/README.md#快速上手) |
-| MMD 开渲前，查当前场景的缺图、漏绑和 Ray 设置 | [mmd-preflight](https://github.com/Elaistra/mmd-preflight) | [指定 PMM 或 EMM 文件](https://github.com/Elaistra/mmd-preflight/blob/main/README.md#快速上手) |
-| 让 AI 按任务匹配本地技能，查看规则入选或跳过的原因 | [agent-skill-router](https://github.com/Elaistra/agent-skill-router) | [用示例试跑 `--explain`](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md#30-秒快速上手免安装) |
-| 只看这次新增的 Markdown 坏链，移动笔记前预览引用变化 | [md-kb-guard](https://github.com/Elaistra/md-kb-guard) | [建立基线并筛选新增错误](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md#30-秒快速上手免安装) |
-| 管理口琴曲库，按文件名搜收藏、找出失效记录 | [delta-harmonica](https://github.com/Elaistra/delta-harmonica) | [收藏夹用法](https://github.com/Elaistra/delta-harmonica/blob/main/README.md#曲库管理)（搜索需新版源码） |
+| 点开试用或看示例 | 项目源码 |
+| :--- | :--- |
+| [检查 AI 记忆库](https://elaistra.github.io/memory-hygiene/)，在浏览器本地找出过期记录和死链 | [memory-hygiene](https://github.com/Elaistra/memory-hygiene) |
+| [批量质检视频](https://github.com/Elaistra/video-qc/blob/main/README.md#快速上手)，按时间码复查黑屏、闪帧和静音 | [video-qc](https://github.com/Elaistra/video-qc) |
+| [预检 MMD 场景](https://github.com/Elaistra/mmd-preflight/blob/main/README.md#快速上手)，开渲前查缺图、漏绑和 Ray 设置 | [mmd-preflight](https://github.com/Elaistra/mmd-preflight) |
+| [试跑 AI 技能匹配](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md#30-秒快速上手免安装)，查看规则入选或跳过的原因 | [agent-skill-router](https://github.com/Elaistra/agent-skill-router) |
+| [筛选新增的笔记坏链](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md#30-秒快速上手免安装)，移动 Markdown 文件前预览引用变化 | [md-kb-guard](https://github.com/Elaistra/md-kb-guard) |
+| [管理口琴曲库](https://github.com/Elaistra/delta-harmonica/blob/main/README.md#曲库管理)，用新版源码搜索收藏、找出失效记录 | [delta-harmonica](https://github.com/Elaistra/delta-harmonica) |
 
 ### 效果预览（`memory-hygiene` 零服务器本地网页版）
 
