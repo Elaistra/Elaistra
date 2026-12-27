@@ -7,8 +7,12 @@
 
 ## 🛠️ 开源工具 / Featured Projects
 
+想直接在浏览器里用？[个人工具箱](https://elaistra.github.io/)可以压缩图片、转换格式和暂存草稿，也能[发起屏幕共享](https://elaistra.github.io/share/)。[查看网站源码](https://github.com/Elaistra/Elaistra.github.io)
+
 | 项目 | 一句话说明 | 技术特点 |
 | :--- | :--- | :--- |
+| **[agent-skill-router](https://github.com/Elaistra/agent-skill-router)** ([中文上手](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md)) | 只在任务匹配时提醒 AI 读取对应的本地技能 | Node.js 免装第三方依赖，支持中英文讨论识别、会话去重和单轮提醒上限 |
+| **[md-kb-guard](https://github.com/Elaistra/md-kb-guard)** ([中文上手](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md)) | 检查笔记里的失效链接，移动文件时预览并更新引用 | Python 标准库，支持标题锚点、历史基线和 Git 提交前检查 |
 | **[memory-hygiene](https://github.com/Elaistra/memory-hygiene)** ([在线体验](https://elaistra.github.io/memory-hygiene/)) | AI 记忆库与规则体检仪（面向 `CLAUDE.md` / `AGENTS.md` / Obsidian AI 笔记） | 零依赖 Python CLI + **100% 本地浏览器拖放网页版（零上传、中英双语）** · 拦住状态污染、补丁空纸条、超期未核对与死链 |
 | **[video-qc](https://github.com/Elaistra/video-qc)** | 本地视频自动化质检与抽帧接触表工具（面向短视频、CG/MMD 成片、AIGC 批量验收） | Python + FFmpeg/FFprobe · 逐帧检测黑屏/闪烁/冻帧/跳帧、CFR/VFR、LUFS/真峰值/削波与音画时长差 |
 | **[mmd-preflight](https://github.com/Elaistra/mmd-preflight)** | 原生 MMD + Ray-MMD 渲前静态安检器 | 零第三方依赖 Python 3.12+ · 离线解析 PMM/EMM/PMX/VMD/Ray 宏，一键拦截缺图、漏绑、抗锯齿误配与开头静音 |
