@@ -16,7 +16,7 @@
 | [预检 MMD 场景](https://github.com/Elaistra/mmd-preflight/blob/main/README.md#快速上手)，开渲前查缺图、漏绑和 Ray 设置 | [mmd-preflight](https://github.com/Elaistra/mmd-preflight) |
 | [试跑 AI 技能匹配](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md#30-秒快速上手免安装)，查看规则入选或跳过的原因 | [agent-skill-router](https://github.com/Elaistra/agent-skill-router) |
 | [筛选新增的笔记坏链](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md#30-秒快速上手免安装)，移动 Markdown 文件前预览引用变化 | [md-kb-guard](https://github.com/Elaistra/md-kb-guard) |
-| [管理口琴曲库](https://github.com/Elaistra/delta-harmonica/blob/main/README.md#曲库管理)，用新版源码搜索收藏、找出失效记录 | [delta-harmonica](https://github.com/Elaistra/delta-harmonica) |
+| [下载口琴工具 Windows 版](https://github.com/Elaistra/delta-harmonica/releases/latest)，搜索收藏、找出失效记录 | [delta-harmonica](https://github.com/Elaistra/delta-harmonica) |
 
 ### 效果预览（`memory-hygiene` 零服务器本地网页版）
 
