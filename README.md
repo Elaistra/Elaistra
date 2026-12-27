@@ -7,16 +7,16 @@
 
 ## 🛠️ 开源工具 / Featured Projects
 
-想直接在浏览器里用？[个人工具箱](https://elaistra.github.io/)可以压缩图片、转换格式和暂存草稿，也能[发起屏幕共享](https://elaistra.github.io/share/)。[查看网站源码](https://github.com/Elaistra/Elaistra.github.io)
+[个人工具箱](https://elaistra.github.io/) · [粘贴截图压缩或转格式](https://elaistra.github.io/#tool-compress) · [随手记草稿](https://elaistra.github.io/#tool-draft) · [共享屏幕或加入观看](https://elaistra.github.io/share/) · [网站源码](https://github.com/Elaistra/Elaistra.github.io)
 
-| 项目 | 一句话说明 | 技术特点 |
+| 想做什么 | 项目 | 直接上手 |
 | :--- | :--- | :--- |
-| **[agent-skill-router](https://github.com/Elaistra/agent-skill-router)** ([中文上手](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md)) | 只在任务匹配时提醒 AI 读取对应的本地技能 | Node.js 免装第三方依赖，支持中英文讨论识别、会话去重和单轮提醒上限 |
-| **[md-kb-guard](https://github.com/Elaistra/md-kb-guard)** ([中文上手](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md)) | 检查笔记里的失效链接，移动文件时预览并更新引用 | Python 标准库，支持标题锚点、历史基线和 Git 提交前检查 |
-| **[memory-hygiene](https://github.com/Elaistra/memory-hygiene)** ([在线体验](https://elaistra.github.io/memory-hygiene/)) | AI 记忆库与规则体检仪（面向 `CLAUDE.md` / `AGENTS.md` / Obsidian AI 笔记） | 零依赖 Python CLI + **100% 本地浏览器拖放网页版（零上传、中英双语）** · 拦住状态污染、补丁空纸条、超期未核对与死链 |
-| **[video-qc](https://github.com/Elaistra/video-qc)** | 本地视频自动化质检与抽帧接触表工具（面向短视频、CG/MMD 成片、AIGC 批量验收） | Python + FFmpeg/FFprobe · 逐帧检测黑屏/闪烁/冻帧/跳帧、CFR/VFR、LUFS/真峰值/削波与音画时长差 |
-| **[mmd-preflight](https://github.com/Elaistra/mmd-preflight)** | 原生 MMD + Ray-MMD 渲前静态安检器 | 零第三方依赖 Python 3.12+ · 离线解析 PMM/EMM/PMX/VMD/Ray 宏，一键拦截缺图、漏绑、抗锯齿误配与开头静音 |
-| **[delta-harmonica](https://github.com/Elaistra/delta-harmonica)** | 自动化口琴演奏工具与社区 MIDI 资源支持 | 桌面自动化辅助工具 |
+| 查 `AGENTS.md`、`CLAUDE.md` 和笔记里的过期记录、死链 | [memory-hygiene](https://github.com/Elaistra/memory-hygiene) | [打开网页版](https://elaistra.github.io/memory-hygiene/)，文件在本机检查 |
+| 批量查成片的黑屏、闪帧和静音，按时间码回看 | [video-qc](https://github.com/Elaistra/video-qc) | [拖入多个视频或生成汇总](https://github.com/Elaistra/video-qc/blob/main/README.md#快速上手) |
+| MMD 开渲前，查当前场景的缺图、漏绑和 Ray 设置 | [mmd-preflight](https://github.com/Elaistra/mmd-preflight) | [指定 PMM 或 EMM 文件](https://github.com/Elaistra/mmd-preflight/blob/main/README.md#快速上手) |
+| 让 AI 按任务匹配本地技能，查看规则入选或跳过的原因 | [agent-skill-router](https://github.com/Elaistra/agent-skill-router) | [用示例试跑 `--explain`](https://github.com/Elaistra/agent-skill-router/blob/main/README.zh-CN.md#30-秒快速上手免安装) |
+| 只看这次新增的 Markdown 坏链，移动笔记前预览引用变化 | [md-kb-guard](https://github.com/Elaistra/md-kb-guard) | [建立基线并筛选新增错误](https://github.com/Elaistra/md-kb-guard/blob/main/README.zh-CN.md#30-秒快速上手免安装) |
+| 管理口琴曲库，按文件名搜收藏、找出失效记录 | [delta-harmonica](https://github.com/Elaistra/delta-harmonica) | [收藏夹用法](https://github.com/Elaistra/delta-harmonica/blob/main/README.md#曲库管理)（搜索需新版源码） |
 
 ### 效果预览（`memory-hygiene` 零服务器本地网页版）
 
